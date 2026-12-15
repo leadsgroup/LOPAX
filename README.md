@@ -32,6 +32,7 @@ alike.
 - [Using LOPAX](#using-lopax)
 - [Contributing](#contributing-to-lopax)
 - [Roadmap](#roadmap)
+- [License](#license)
 - [Get in Touch](#get-in-touch)
 
 ## Status
@@ -123,6 +124,11 @@ a source for every parameter, and a verification or validation case for every ch
 - Bring the code into line with RCAIDE's coding style: file headers, docstrings in the RCAIDE format, and no values
   defined at module level.
 - Move the model into RCAIDE as an analysis once it is validated.
+
+## License
+
+LOPAX is released under the GNU Affero General Public License, version 3, the same license as RCAIDE. See
+[LICENSE](LICENSE).
 
 ## Get in Touch
 
