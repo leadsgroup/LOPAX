@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="docs/LOPAX_Logo.png" width=25% height=25%>
+</p>
+
+<p align="center">
   <a href="https://aerospace.illinois.edu">
     <img src="https://raw.githubusercontent.com/leadsgroup/RCAIDE_Website/main/assets/img/Illinois_logo_fullcolor_rgb.png" height="90">
   </a>
@@ -15,9 +19,9 @@
 
 ---
 
-# LOPAX: Passenger Egress Model on the RCAIDE Layout of Passenger Accommodations
+# LOPAX: Layout of Passenger Accommodations Optimization
 
-LOPAX simulates the emergency evacuation of an aircraft cabin. It reads the layout of passenger accommodations
+LOPAX, the Layout of Passenger Accommodations Optimization code, simulates the emergency evacuation of an aircraft cabin. It reads the layout of passenger accommodations
 (LOPA) and the typed emergency exits of an [RCAIDE](https://github.com/leadsgroup/RCAIDE_LEADS) vehicle, turns the
 cabin into a grid, routes every passenger to an exit, and runs an event-driven crowd simulation, once or as a Monte
 Carlo study. It does not assume a seating arrangement, so it applies to tube-and-wing and blended-wing-body cabins
