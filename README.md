@@ -114,6 +114,15 @@ import LOPAX
 
 ## Contributing to LOPAX
 
+**Developers**
+* Yair Guerrero
+* Matthew Clarke
+
+LOPAX is developed by the [Laboratory for Emerging Aircraft Design and Systems (LEADS)](https://www.leadsresearchgroup.com/)
+in the Department of Aerospace Engineering at the University of Illinois Urbana-Champaign.
+
+**Getting Involved**
+
 LOPAX follows the conventions of RCAIDE: one purpose per function, documented inputs and outputs with their units,
 a source for every parameter, and a verification or validation case for every change. Submit changes through a
 [pull request](https://github.com/leadsgroup/LOPAX/pulls).
@@ -129,6 +138,8 @@ a source for every parameter, and a verification or validation case for every ch
 
 LOPAX is released under the GNU Affero General Public License, version 3, the same license as RCAIDE. See
 [LICENSE](LICENSE).
+
+Copyright (C) 2026 Laboratory for Emerging Aircraft Design and Systems (LEADS).
 
 ## Get in Touch
 
